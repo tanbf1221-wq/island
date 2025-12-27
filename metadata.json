@@ -1,0 +1,9 @@
+{
+  "name": "Island Wanderer - Travel Planner",
+  "description": "A cozy, Animal Crossing-inspired group travel planner with real-time sync, expense tracking, and journal features.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
